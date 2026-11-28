@@ -1,100 +1,93 @@
 [
   {
+    "title": "Claude Code sabotage: preliminary benchmarking",
+    "score": 399,
+    "by": "abedelez",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "comments": 141
+  },
+  {
+    "title": "If AI takes every job who will buy things?",
+    "score": 15,
+    "by": "coryalthoff",
+    "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+    "comments": 11
+  },
+  {
+    "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+    "score": 84,
+    "by": "BaudouinVH",
+    "url": "https://scriptor-pro.github.io/luciole-mono/",
+    "comments": 34
+  },
+  {
+    "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+    "score": 33,
+    "by": "RiccardoSottini",
+    "url": "https://github.com/RiccardoSottini/AffrescoUI",
+    "comments": 27
+  },
+  {
+    "title": "Loom seamlessly combines weaving, knitting and braiding",
+    "score": 231,
+    "by": "PaulHoule",
+    "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+    "comments": 28
+  },
+  {
+    "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+    "score": 42,
+    "by": "abijahkaj",
+    "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+    "comments": 25
+  },
+  {
     "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-    "score": 214,
+    "score": 404,
     "by": "mday404",
     "url": "https://bouncemarket.minhanhday.com/",
-    "comments": 57
+    "comments": 137
   },
   {
-    "title": "Group chat where your AI talks behind your back",
-    "score": 569,
-    "by": "utiiiD",
-    "url": "https://construct22.com/",
-    "comments": 247
+    "title": "Michael Nielsen took down his book on neural nets",
+    "score": 622,
+    "by": "brandonb",
+    "url": "https://neuralnetworksanddeeplearning.com/",
+    "comments": 447
   },
   {
-    "title": "AI made self-hosting fun again",
-    "score": 981,
-    "by": "jlelse",
-    "url": "https://janlukas.blog/posts/ai-self-hosting",
-    "comments": 464
+    "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+    "score": 22,
+    "by": "nathan_f77",
+    "url": "https://fleetlayer.ai/",
+    "comments": 14
   },
   {
-    "title": "US Air Force's cloud computing platform hacked",
-    "score": 205,
-    "by": "freakynit",
-    "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
-    "comments": 122
+    "title": "Started writing book on how ai changes development.formals, docs, tests",
+    "score": 4,
+    "by": "alexnewman",
+    "url": "https://github.com/posix4e/growing-verified-systems",
+    "comments": 1
   },
   {
-    "title": "The need for a formally verifiable mainstream programming language",
-    "score": 239,
-    "by": "todsacerdoti",
-    "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
-    "comments": 251
+    "title": "Show HN: Analysis of Hacker News predictions since 2008",
+    "score": 112,
+    "by": "mv4",
+    "url": "https://hnpredictions.com/",
+    "comments": 92
   },
   {
     "title": "Claude sabotaging ML research tasks?",
-    "score": 320,
+    "score": 749,
     "by": "baobabKoodaa",
     "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-    "comments": 173
+    "comments": 328
   },
   {
     "title": "\"What's Claude's fursona?\" and other questions",
-    "score": 112,
+    "score": 205,
     "by": "Mond_",
     "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-    "comments": 84
-  },
-  {
-    "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-    "score": 403,
-    "by": "ritzaco",
-    "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-    "comments": 326
-  },
-  {
-    "title": "An introduction to uncertainty in machine learning",
-    "score": 131,
-    "by": "chrhenning",
-    "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
-    "comments": 12
-  },
-  {
-    "title": "AI on brink of making online security useless, mathematicians fear",
-    "score": 99,
-    "by": "conradqh",
-    "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
-    "comments": 119
-  },
-  {
-    "title": "Show HN: I wrote an entire Vim manual over 4 years",
-    "score": 274,
-    "by": "thanato0s",
-    "url": "http://themouseless.dev/vim/",
-    "comments": 93
-  },
-  {
-    "title": "An algebraic quantization of gravity from the null cone",
-    "score": 263,
-    "by": "hecmmm",
-    "url": "https://arxiv.org/abs/2611.34924",
-    "comments": 115
-  },
-  {
-    "title": "Head of Software Engineering – NOX Metals",
-    "score": 1,
-    "by": "zane_heng",
-    "url": "",
-    "comments": 0
-  },
-  {
-    "title": "The New York Times warns photographers not to update Photoshop over AI features",
-    "score": 677,
-    "by": "rmason",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-    "comments": 543
+    "comments": 199
   }
 ]
