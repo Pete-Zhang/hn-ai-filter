@@ -1,93 +1,79 @@
 [
   {
-    "title": "Claude Code sabotage: preliminary benchmarking",
-    "score": 399,
-    "by": "abedelez",
-    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-    "comments": 141
+    "title": "Get a Cable Modem Go to Jail (1999)",
+    "score": 129,
+    "by": "romania1",
+    "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+    "comments": 65
   },
   {
-    "title": "If AI takes every job who will buy things?",
-    "score": 15,
-    "by": "coryalthoff",
-    "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
-    "comments": 11
+    "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+    "score": 45,
+    "by": "mpweiher",
+    "url": "https://danilafe.com/blog/verifiable_language/",
+    "comments": 16
   },
   {
-    "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-    "score": 84,
-    "by": "BaudouinVH",
-    "url": "https://scriptor-pro.github.io/luciole-mono/",
-    "comments": 34
+    "title": "Show HN: I made a tiny live replica of SFO",
+    "score": 525,
+    "by": "eiiot",
+    "url": "https://tinysfo.com/",
+    "comments": 156
   },
   {
-    "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-    "score": 33,
-    "by": "RiccardoSottini",
-    "url": "https://github.com/RiccardoSottini/AffrescoUI",
-    "comments": 27
+    "title": "Optimizing Rustc's next trait solver",
+    "score": 188,
+    "by": "g0xA52A2A",
+    "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+    "comments": 23
   },
   {
-    "title": "Loom seamlessly combines weaving, knitting and braiding",
-    "score": 231,
-    "by": "PaulHoule",
-    "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-    "comments": 28
+    "title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
+    "score": 8,
+    "by": "garygao",
+    "url": "https://www.clawdtime.com/",
+    "comments": 6
   },
   {
-    "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
-    "score": 42,
-    "by": "abijahkaj",
-    "url": "https://koppar.ai/blog/lte-modem-bring-up/",
-    "comments": 25
+    "title": "Gmail \"Send as\" ends January 2027",
+    "score": 528,
+    "by": "tombakerbuilds",
+    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "comments": 284
   },
   {
-    "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-    "score": 404,
-    "by": "mday404",
-    "url": "https://bouncemarket.minhanhday.com/",
-    "comments": 137
+    "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+    "score": 76,
+    "by": "whatisthiseven",
+    "url": "https://pequalnp.com/pnp",
+    "comments": 69
   },
   {
-    "title": "Michael Nielsen took down his book on neural nets",
-    "score": 622,
-    "by": "brandonb",
-    "url": "https://neuralnetworksanddeeplearning.com/",
-    "comments": 447
-  },
-  {
-    "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-    "score": 22,
-    "by": "nathan_f77",
-    "url": "https://fleetlayer.ai/",
-    "comments": 14
-  },
-  {
-    "title": "Started writing book on how ai changes development.formals, docs, tests",
-    "score": 4,
-    "by": "alexnewman",
-    "url": "https://github.com/posix4e/growing-verified-systems",
-    "comments": 1
-  },
-  {
-    "title": "Show HN: Analysis of Hacker News predictions since 2008",
-    "score": 112,
-    "by": "mv4",
-    "url": "https://hnpredictions.com/",
-    "comments": 92
-  },
-  {
-    "title": "Claude sabotaging ML research tasks?",
-    "score": 749,
-    "by": "baobabKoodaa",
-    "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+    "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+    "score": 383,
+    "by": "Alien1Being",
+    "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
     "comments": 328
   },
   {
-    "title": "\"What's Claude's fursona?\" and other questions",
-    "score": 205,
-    "by": "Mond_",
-    "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-    "comments": 199
+    "title": "AI wiki clones are hurting your favourite wiki",
+    "score": 12,
+    "by": "enews01",
+    "url": "https://wiki.arenatech.dev/ai-wiki-clones/",
+    "comments": 2
+  },
+  {
+    "title": "Show HN: Archive95, an independent archive of the early web",
+    "score": 133,
+    "by": "WumboSpasm",
+    "url": "https://archive95.net/",
+    "comments": 17
+  },
+  {
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "score": 974,
+    "by": "abedelez",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "comments": 388
   }
 ]
