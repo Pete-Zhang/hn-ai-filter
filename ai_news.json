@@ -1,79 +1,79 @@
 [
   {
-    "title": "Get a Cable Modem Go to Jail (1999)",
-    "score": 129,
-    "by": "romania1",
-    "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-    "comments": 65
+    "title": "Cryptanalytic result from Anthropic: paper title leaked",
+    "score": 283,
+    "by": "aklein",
+    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+    "comments": 403
   },
   {
-    "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+    "title": "CrowdGPT – A Collaboratively Trained AI",
+    "score": 20,
+    "by": "Vxtzq",
+    "url": "https://www.crowdgpt.net/",
+    "comments": 4
+  },
+  {
+    "title": "We Must Pace the Frontier, Part 2",
+    "score": 205,
+    "by": "denysvitali",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "comments": 357
+  },
+  {
+    "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
+    "score": 117,
+    "by": "haunter",
+    "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+    "comments": 56
+  },
+  {
+    "title": "Compare AI models side by side in a spreadsheet format",
+    "score": 30,
+    "by": "tmslnz",
+    "url": "https://gentable.ai/",
+    "comments": 9
+  },
+  {
+    "title": "The TV Mahjong Game: Straight and to the Point",
+    "score": 49,
+    "by": "nicole_express",
+    "url": "https://nicole.express/2026/girlfriend-mode-activated.html",
+    "comments": 4
+  },
+  {
+    "title": "Show HN: Web app to practice piano from a MIDI file",
+    "score": 16,
+    "by": "AlexITC",
+    "url": "https://piano.alexitc.com",
+    "comments": 4
+  },
+  {
+    "title": "Claude and I found a dwarf planet candidate",
+    "score": 510,
+    "by": "nhatcher",
+    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "comments": 188
+  },
+  {
+    "title": "AI is now smarter than me",
+    "score": 157,
+    "by": "MaximilianEmel",
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+    "comments": 153
+  },
+  {
+    "title": "People report Claude sabotages any ML-related projects/tasks",
+    "score": 993,
+    "by": "nvmdbljstm",
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+    "comments": 329
+  },
+  {
+    "title": "JetBrains Subscription Prices Will Increase on February 1, 2027",
     "score": 45,
-    "by": "mpweiher",
-    "url": "https://danilafe.com/blog/verifiable_language/",
-    "comments": 16
-  },
-  {
-    "title": "Show HN: I made a tiny live replica of SFO",
-    "score": 525,
-    "by": "eiiot",
-    "url": "https://tinysfo.com/",
-    "comments": 156
-  },
-  {
-    "title": "Optimizing Rustc's next trait solver",
-    "score": 188,
-    "by": "g0xA52A2A",
-    "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-    "comments": 23
-  },
-  {
-    "title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
-    "score": 8,
-    "by": "garygao",
-    "url": "https://www.clawdtime.com/",
-    "comments": 6
-  },
-  {
-    "title": "Gmail \"Send as\" ends January 2027",
-    "score": 528,
-    "by": "tombakerbuilds",
-    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-    "comments": 284
-  },
-  {
-    "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-    "score": 76,
-    "by": "whatisthiseven",
-    "url": "https://pequalnp.com/pnp",
+    "by": "andyexeter",
+    "url": "https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/",
     "comments": 69
-  },
-  {
-    "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-    "score": 383,
-    "by": "Alien1Being",
-    "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-    "comments": 328
-  },
-  {
-    "title": "AI wiki clones are hurting your favourite wiki",
-    "score": 12,
-    "by": "enews01",
-    "url": "https://wiki.arenatech.dev/ai-wiki-clones/",
-    "comments": 2
-  },
-  {
-    "title": "Show HN: Archive95, an independent archive of the early web",
-    "score": 133,
-    "by": "WumboSpasm",
-    "url": "https://archive95.net/",
-    "comments": 17
-  },
-  {
-    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-    "score": 974,
-    "by": "abedelez",
-    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-    "comments": 388
   }
 ]
