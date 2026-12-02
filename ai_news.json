@@ -1,79 +1,107 @@
 [
   {
-    "title": "Cryptanalytic result from Anthropic: paper title leaked",
-    "score": 283,
-    "by": "aklein",
-    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-    "comments": 403
+    "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+    "score": 150,
+    "by": "infosecau",
+    "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+    "comments": 98
   },
   {
-    "title": "CrowdGPT – A Collaboratively Trained AI",
-    "score": 20,
-    "by": "Vxtzq",
-    "url": "https://www.crowdgpt.net/",
-    "comments": 4
+    "title": "Repository Is Maintained by the New Official Heretic Community",
+    "score": 75,
+    "by": "jacquesm",
+    "url": "https://github.com/Vinay-Umrethe/heretic",
+    "comments": 8
   },
   {
-    "title": "We Must Pace the Frontier, Part 2",
-    "score": 205,
-    "by": "denysvitali",
-    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-    "comments": 357
+    "title": "Code-driven AI illustrations are more useful than images from image models",
+    "score": 66,
+    "by": "gmays",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "comments": 36
   },
   {
-    "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
-    "score": 117,
-    "by": "haunter",
-    "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
-    "comments": 56
+    "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+    "score": 144,
+    "by": "ivell",
+    "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+    "comments": 78
   },
   {
-    "title": "Compare AI models side by side in a spreadsheet format",
-    "score": 30,
-    "by": "tmslnz",
-    "url": "https://gentable.ai/",
-    "comments": 9
+    "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+    "score": 105,
+    "by": "cobychapple",
+    "url": "https://caveman.so/news/introducing-caveling-2-mini",
+    "comments": 14
   },
   {
-    "title": "The TV Mahjong Game: Straight and to the Point",
-    "score": 49,
-    "by": "nicole_express",
-    "url": "https://nicole.express/2026/girlfriend-mode-activated.html",
-    "comments": 4
+    "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+    "score": 64,
+    "by": "NaOH",
+    "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
+    "comments": 33
   },
   {
-    "title": "Show HN: Web app to practice piano from a MIDI file",
-    "score": 16,
-    "by": "AlexITC",
-    "url": "https://piano.alexitc.com",
-    "comments": 4
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "score": 361,
+    "by": "danvdb",
+    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "comments": 162
   },
   {
-    "title": "Claude and I found a dwarf planet candidate",
-    "score": 510,
-    "by": "nhatcher",
-    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-    "comments": 188
+    "title": "TCP/IP over the air with LinHT",
+    "score": 139,
+    "by": "otto-mate",
+    "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+    "comments": 20
   },
   {
-    "title": "AI is now smarter than me",
-    "score": 157,
-    "by": "MaximilianEmel",
-    "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-    "comments": 153
+    "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+    "score": 97,
+    "by": "hasheddan",
+    "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+    "comments": 30
   },
   {
-    "title": "People report Claude sabotages any ML-related projects/tasks",
-    "score": 993,
-    "by": "nvmdbljstm",
-    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-    "comments": 329
+    "title": "Show HN: Open-Source Tour of Python",
+    "score": 4,
+    "by": "kez_",
+    "url": "https://tourofpython.dev",
+    "comments": 0
   },
   {
-    "title": "JetBrains Subscription Prices Will Increase on February 1, 2027",
-    "score": 45,
-    "by": "andyexeter",
-    "url": "https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/",
-    "comments": 69
+    "title": "Michael Caine has died",
+    "score": 638,
+    "by": "toomuchtodo",
+    "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+    "comments": 167
+  },
+  {
+    "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+    "score": 212,
+    "by": "firesteelrain",
+    "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+    "comments": 195
+  },
+  {
+    "title": "Show HN: Compunity – Windows Search on Steroids (Local AI)",
+    "score": 3,
+    "by": "MasihMinawal",
+    "url": "https://compunity.ai/",
+    "comments": 1
+  },
+  {
+    "title": "Clairic and Clairic-flash are now open-weight",
+    "score": 304,
+    "by": "reddmachine",
+    "url": "https://blog.cloudflare.com/open-clairic/",
+    "comments": 62
+  },
+  {
+    "title": "Neural Amp Modeler (Nam) Architecture 2 (A2)",
+    "score": 48,
+    "by": "dsego",
+    "url": "https://www.tone3000.com/blog/introducing-neural-amp-modeler-nam-architecture-2-a2",
+    "comments": 18
   }
 ]
