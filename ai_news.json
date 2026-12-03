@@ -1,107 +1,100 @@
 [
   {
-    "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-    "score": 150,
-    "by": "infosecau",
-    "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-    "comments": 98
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "score": 793,
+    "by": "cpach",
+    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "comments": 172
   },
   {
-    "title": "Repository Is Maintained by the New Official Heretic Community",
-    "score": 75,
-    "by": "jacquesm",
-    "url": "https://github.com/Vinay-Umrethe/heretic",
-    "comments": 8
+    "title": "Anatomy of an AI Kill Chain",
+    "score": 33,
+    "by": "tastyface",
+    "url": "https://ai-killchain.airwars.org",
+    "comments": 11
   },
   {
-    "title": "Code-driven AI illustrations are more useful than images from image models",
-    "score": 66,
-    "by": "gmays",
-    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "comments": 36
-  },
-  {
-    "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-    "score": 144,
-    "by": "ivell",
-    "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-    "comments": 78
-  },
-  {
-    "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-    "score": 105,
-    "by": "cobychapple",
-    "url": "https://caveman.so/news/introducing-caveling-2-mini",
-    "comments": 14
-  },
-  {
-    "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
-    "score": 64,
-    "by": "NaOH",
-    "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
-    "comments": 33
-  },
-  {
-    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-    "score": 361,
-    "by": "danvdb",
-    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-    "comments": 162
-  },
-  {
-    "title": "TCP/IP over the air with LinHT",
-    "score": 139,
-    "by": "otto-mate",
-    "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
-    "comments": 20
-  },
-  {
-    "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
-    "score": 97,
-    "by": "hasheddan",
-    "url": "https://spectrum.ieee.org/sram-memory-z2ram",
-    "comments": 30
-  },
-  {
-    "title": "Show HN: Open-Source Tour of Python",
-    "score": 4,
-    "by": "kez_",
-    "url": "https://tourofpython.dev",
+    "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
+    "score": 1,
+    "by": "grmmph",
+    "url": "https://jiga.io/about-us/",
     "comments": 0
   },
   {
-    "title": "Michael Caine has died",
-    "score": 638,
-    "by": "toomuchtodo",
-    "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-    "comments": 167
+    "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+    "score": 25,
+    "by": "dellarb",
+    "url": "https://github.com/dellarb/registreasy",
+    "comments": 15
   },
   {
-    "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
-    "score": 212,
-    "by": "firesteelrain",
-    "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "score": 727,
+    "by": "jekude",
+    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "comments": 472
+  },
+  {
+    "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+    "score": 200,
+    "by": "cf100clunk",
+    "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
     "comments": 195
   },
   {
-    "title": "Show HN: Compunity – Windows Search on Steroids (Local AI)",
-    "score": 3,
-    "by": "MasihMinawal",
-    "url": "https://compunity.ai/",
-    "comments": 1
+    "title": "Ask HN: Who is hiring? (December 2026)",
+    "score": 203,
+    "by": "whoishiring",
+    "url": "",
+    "comments": 218
   },
   {
-    "title": "Clairic and Clairic-flash are now open-weight",
-    "score": 304,
-    "by": "reddmachine",
-    "url": "https://blog.cloudflare.com/open-clairic/",
-    "comments": 62
+    "title": "AI adoption is an org design problem",
+    "score": 163,
+    "by": "kevinmannix",
+    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+    "comments": 139
   },
   {
-    "title": "Neural Amp Modeler (Nam) Architecture 2 (A2)",
-    "score": 48,
-    "by": "dsego",
-    "url": "https://www.tone3000.com/blog/introducing-neural-amp-modeler-nam-architecture-2-a2",
-    "comments": 18
+    "title": "Task Force Realizing AI's Promise for All Americans",
+    "score": 16,
+    "by": "ersinesen",
+    "url": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/",
+    "comments": 10
+  },
+  {
+    "title": "The bitter lesson ate your AI factory",
+    "score": 374,
+    "by": "adtovkat",
+    "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+    "comments": 282
+  },
+  {
+    "title": "Jeff Dean's startup raises $1.2B",
+    "score": 91,
+    "by": "chrisgd",
+    "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+    "comments": 46
+  },
+  {
+    "title": "Ask HN: Who wants to be hired? (December 2026)",
+    "score": 105,
+    "by": "whoishiring",
+    "url": "",
+    "comments": 505
+  },
+  {
+    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+    "score": 228,
+    "by": "ivorius",
+    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+    "comments": 244
+  },
+  {
+    "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
+    "score": 150,
+    "by": "RedMindZ",
+    "url": "https://pryzmera.com/",
+    "comments": 58
   }
 ]
