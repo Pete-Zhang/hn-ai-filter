@@ -1,100 +1,86 @@
 [
   {
-    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-    "score": 793,
-    "by": "cpach",
-    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-    "comments": 172
-  },
-  {
-    "title": "Anatomy of an AI Kill Chain",
-    "score": 33,
-    "by": "tastyface",
-    "url": "https://ai-killchain.airwars.org",
-    "comments": 11
-  },
-  {
-    "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
-    "score": 1,
-    "by": "grmmph",
-    "url": "https://jiga.io/about-us/",
-    "comments": 0
-  },
-  {
-    "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
-    "score": 25,
-    "by": "dellarb",
-    "url": "https://github.com/dellarb/registreasy",
-    "comments": 15
-  },
-  {
-    "title": "Anthropic and OpenAI should release their secret internal models",
-    "score": 727,
-    "by": "jekude",
-    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-    "comments": 472
-  },
-  {
-    "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-    "score": 200,
-    "by": "cf100clunk",
-    "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
-    "comments": 195
-  },
-  {
-    "title": "Ask HN: Who is hiring? (December 2026)",
-    "score": 203,
-    "by": "whoishiring",
-    "url": "",
-    "comments": 218
-  },
-  {
-    "title": "AI adoption is an org design problem",
-    "score": 163,
-    "by": "kevinmannix",
-    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-    "comments": 139
-  },
-  {
-    "title": "Task Force Realizing AI's Promise for All Americans",
-    "score": 16,
-    "by": "ersinesen",
-    "url": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "score": 49,
+    "by": "cbeuw",
+    "url": "https://an.dywa.ng/ecc.html",
     "comments": 10
   },
   {
-    "title": "The bitter lesson ate your AI factory",
-    "score": 374,
-    "by": "adtovkat",
-    "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-    "comments": 282
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "score": 326,
+    "by": "sheep1165",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "comments": 155
   },
   {
-    "title": "Jeff Dean's startup raises $1.2B",
-    "score": 91,
-    "by": "chrisgd",
-    "url": "https://www.discoveryloop.com/blog/our-seed-round/",
-    "comments": 46
+    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+    "score": 107,
+    "by": "jcolot",
+    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+    "comments": 70
   },
   {
-    "title": "Ask HN: Who wants to be hired? (December 2026)",
-    "score": 105,
-    "by": "whoishiring",
-    "url": "",
-    "comments": 505
+    "title": "Rex is now available to everyone",
+    "score": 1002,
+    "by": "kylebarron",
+    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "comments": 350
   },
   {
-    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-    "score": 228,
-    "by": "ivorius",
-    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-    "comments": 244
+    "title": "Plain Text Accounting",
+    "score": 128,
+    "by": "saikatsg",
+    "url": "https://plaintextaccounting.org/",
+    "comments": 50
   },
   {
-    "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
-    "score": 150,
-    "by": "RedMindZ",
-    "url": "https://pryzmera.com/",
-    "comments": 58
+    "title": "I quit big tech to build with AI",
+    "score": 772,
+    "by": "James_Stryker_D",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "comments": 400
+  },
+  {
+    "title": "Post-quantum key exchange in Tailscale v1.106",
+    "score": 486,
+    "by": "tatersolid",
+    "url": "https://tailscale.com/blog/pqc-key-exchange",
+    "comments": 93
+  },
+  {
+    "title": "Intellectual Debt After Generative AI",
+    "score": 316,
+    "by": "theanonymousone",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "comments": 266
+  },
+  {
+    "title": "Qwen4-35B-A3B",
+    "score": 884,
+    "by": "Philpax",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "comments": 216
+  },
+  {
+    "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+    "score": 266,
+    "by": "thehoff",
+    "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+    "comments": 139
+  },
+  {
+    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+    "score": 328,
+    "by": "ryan_j_naughton",
+    "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+    "comments": 299
+  },
+  {
+    "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+    "score": 145,
+    "by": "zener79",
+    "url": "https://github.com/giovantenne/nixorium",
+    "comments": 52
   }
 ]
