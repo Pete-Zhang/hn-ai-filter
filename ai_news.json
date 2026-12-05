@@ -1,86 +1,93 @@
 [
   {
-    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "score": 49,
-    "by": "cbeuw",
-    "url": "https://an.dywa.ng/ecc.html",
-    "comments": 10
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "score": 42,
+    "by": "tosh",
+    "url": "https://github.com/openai/mcpfs",
+    "comments": 22
   },
   {
-    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "score": 326,
-    "by": "sheep1165",
-    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-    "comments": 155
+    "title": "Claude refuses to share information on Dario Amodei's wife",
+    "score": 121,
+    "by": "mgh2",
+    "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+    "comments": 56
   },
   {
-    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-    "score": 107,
-    "by": "jcolot",
-    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-    "comments": 70
+    "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+    "score": 27,
+    "by": "ClearwayLaw",
+    "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+    "comments": 4
   },
   {
-    "title": "Rex is now available to everyone",
-    "score": 1002,
-    "by": "kylebarron",
-    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-    "comments": 350
+    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "score": 219,
+    "by": "lukaspetersson",
+    "url": "https://andonlabs.com/evals/mmm-bench",
+    "comments": 152
   },
   {
-    "title": "Plain Text Accounting",
-    "score": 128,
-    "by": "saikatsg",
-    "url": "https://plaintextaccounting.org/",
-    "comments": 50
+    "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+    "score": 9,
+    "by": "learner_yearner",
+    "url": "https://kidger.site/thoughts/just-know-stuff/",
+    "comments": 3
   },
   {
-    "title": "I quit big tech to build with AI",
-    "score": 772,
-    "by": "James_Stryker_D",
-    "url": "https://drawsolve.com/blog/building-with-ai",
-    "comments": 400
-  },
-  {
-    "title": "Post-quantum key exchange in Tailscale v1.106",
-    "score": 486,
-    "by": "tatersolid",
-    "url": "https://tailscale.com/blog/pqc-key-exchange",
-    "comments": 93
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "score": 751,
+    "by": "maplet",
+    "url": "https://echo.ls/dots-cwc/",
+    "comments": 380
   },
   {
     "title": "Intellectual Debt After Generative AI",
-    "score": 316,
+    "score": 645,
     "by": "theanonymousone",
     "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-    "comments": 266
+    "comments": 435
   },
   {
-    "title": "Qwen4-35B-A3B",
-    "score": 884,
-    "by": "Philpax",
-    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "comments": 216
+    "title": "AI data centers are paying up to 20x more than homebuilders for land",
+    "score": 11,
+    "by": "gwu78",
+    "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+    "comments": 0
   },
   {
-    "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-    "score": 266,
-    "by": "thehoff",
-    "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-    "comments": 139
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "score": 240,
+    "by": "xhevahir",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "comments": 148
   },
   {
-    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-    "score": 328,
-    "by": "ryan_j_naughton",
-    "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-    "comments": 299
+    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+    "score": 7,
+    "by": "rbanffy",
+    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "comments": 0
   },
   {
-    "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-    "score": 145,
-    "by": "zener79",
-    "url": "https://github.com/giovantenne/nixorium",
-    "comments": 52
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "score": 965,
+    "by": "cbeuw",
+    "url": "https://an.dywa.ng/ecc.html",
+    "comments": 646
+  },
+  {
+    "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+    "score": 170,
+    "by": "siguiriya",
+    "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+    "comments": 88
+  },
+  {
+    "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+    "score": 12,
+    "by": "helaoban",
+    "url": "",
+    "comments": 10
   }
 ]
