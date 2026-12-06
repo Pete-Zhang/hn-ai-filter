@@ -1,93 +1,72 @@
 [
   {
-    "title": "OpenAI mcpfs: MCP Filesystem Tools",
-    "score": 42,
-    "by": "tosh",
-    "url": "https://github.com/openai/mcpfs",
-    "comments": 22
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "score": 102,
+    "by": "Noaidi",
+    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+    "comments": 43
   },
   {
-    "title": "Claude refuses to share information on Dario Amodei's wife",
-    "score": 121,
-    "by": "mgh2",
-    "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-    "comments": 56
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "score": 341,
+    "by": "gmays",
+    "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "comments": 108
   },
   {
-    "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-    "score": 27,
-    "by": "ClearwayLaw",
-    "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-    "comments": 4
-  },
-  {
-    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-    "score": 219,
-    "by": "lukaspetersson",
-    "url": "https://andonlabs.com/evals/mmm-bench",
-    "comments": 152
-  },
-  {
-    "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
-    "score": 9,
-    "by": "learner_yearner",
-    "url": "https://kidger.site/thoughts/just-know-stuff/",
+    "title": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
+    "score": 12,
+    "by": "brudgers",
+    "url": "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/",
     "comments": 3
   },
   {
-    "title": "My OpenAI Dot made a discovery without me asking",
-    "score": 751,
-    "by": "maplet",
-    "url": "https://echo.ls/dots-cwc/",
-    "comments": 380
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "score": 267,
+    "by": "rexbee",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "comments": 102
   },
   {
-    "title": "Intellectual Debt After Generative AI",
-    "score": 645,
-    "by": "theanonymousone",
-    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-    "comments": 435
+    "title": "I gave Claude a $100 drone and some instructions",
+    "score": 290,
+    "by": "oleksg",
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "comments": 110
   },
   {
-    "title": "AI data centers are paying up to 20x more than homebuilders for land",
+    "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+    "score": 173,
+    "by": "froh",
+    "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+    "comments": 60
+  },
+  {
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "score": 1197,
+    "by": "aghuang",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "comments": 790
+  },
+  {
+    "title": "Japanese artist baits hackers with 600M fake identities",
     "score": 11,
-    "by": "gwu78",
-    "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
-    "comments": 0
+    "by": "iamnothere",
+    "url": "https://www.notebookcheck.net/Japanese-artist-baits-hackers-with-600-million-fake-identities.1469426.0.html",
+    "comments": 1
   },
   {
-    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-    "score": 240,
-    "by": "xhevahir",
-    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-    "comments": 148
+    "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+    "score": 115,
+    "by": "flawn",
+    "url": "https://ghollbeck.github.io/claude-coke-blog/",
+    "comments": 76
   },
   {
     "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-    "score": 7,
+    "score": 147,
     "by": "rbanffy",
     "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-    "comments": 0
-  },
-  {
-    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "score": 965,
-    "by": "cbeuw",
-    "url": "https://an.dywa.ng/ecc.html",
-    "comments": 646
-  },
-  {
-    "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-    "score": 170,
-    "by": "siguiriya",
-    "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
-    "comments": 88
-  },
-  {
-    "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
-    "score": 12,
-    "by": "helaoban",
-    "url": "",
-    "comments": 10
+    "comments": 52
   }
 ]
