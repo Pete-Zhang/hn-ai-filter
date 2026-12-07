@@ -1,72 +1,79 @@
 [
   {
-    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-    "score": 102,
-    "by": "Noaidi",
-    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-    "comments": 43
+    "title": "Critical Vulnerability Chain in TeamViewer Clients",
+    "score": 488,
+    "by": "gaybees",
+    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+    "comments": 128
   },
   {
-    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-    "score": 341,
-    "by": "gmays",
-    "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+    "score": 24,
+    "by": "lemonmint",
+    "url": "https://github.com/gfire-sigs/gvx",
+    "comments": 2
+  },
+  {
+    "title": "Ask HN: Is Learning a Waste of Time?",
+    "score": 101,
+    "by": "dylanhouli",
+    "url": "",
     "comments": 108
   },
   {
-    "title": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
-    "score": 12,
-    "by": "brudgers",
-    "url": "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/",
-    "comments": 3
+    "title": "Little Snitch 7 is available",
+    "score": 195,
+    "by": "gilmead",
+    "url": "https://www.obdev.at/products/littlesnitch/index.html",
+    "comments": 109
   },
   {
-    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-    "score": 267,
-    "by": "rexbee",
-    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-    "comments": 102
+    "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+    "score": 468,
+    "by": "jamesdwilson",
+    "url": "",
+    "comments": 139
   },
   {
-    "title": "I gave Claude a $100 drone and some instructions",
-    "score": 290,
-    "by": "oleksg",
-    "url": "https://oleksgorpynich.com/blog/claude-drone",
-    "comments": 110
+    "title": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
+    "score": 4,
+    "by": "mateodelnorte",
+    "url": "https://github.com/gitkb/meta",
+    "comments": 0
   },
   {
-    "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-    "score": 173,
-    "by": "froh",
-    "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-    "comments": 60
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "score": 228,
+    "by": "fbrusch",
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "comments": 89
   },
   {
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "score": 1197,
-    "by": "aghuang",
-    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-    "comments": 790
+    "title": "Show HN: Low-Poly Version of Helsinki",
+    "score": 126,
+    "by": "wyozi",
+    "url": "https://helsinki.catjam.fi/",
+    "comments": 38
   },
   {
-    "title": "Japanese artist baits hackers with 600M fake identities",
-    "score": 11,
-    "by": "iamnothere",
-    "url": "https://www.notebookcheck.net/Japanese-artist-baits-hackers-with-600-million-fake-identities.1469426.0.html",
-    "comments": 1
+    "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+    "score": 100,
+    "by": "cdrnsf",
+    "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+    "comments": 67
   },
   {
-    "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-    "score": 115,
-    "by": "flawn",
-    "url": "https://ghollbeck.github.io/claude-coke-blog/",
-    "comments": 76
+    "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+    "score": 413,
+    "by": "lucamark",
+    "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+    "comments": 172
   },
   {
-    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-    "score": 147,
-    "by": "rbanffy",
-    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-    "comments": 52
+    "title": "Amazon Ergo vs. Claude: A Code Review Benchmark",
+    "score": 22,
+    "by": "eddfreitas",
+    "url": "https://kodus.io/en/amazon-ergo-vs-claude/",
+    "comments": 4
   }
 ]
