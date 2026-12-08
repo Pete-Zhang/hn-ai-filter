@@ -1,79 +1,93 @@
 [
   {
-    "title": "Critical Vulnerability Chain in TeamViewer Clients",
-    "score": 488,
-    "by": "gaybees",
-    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-    "comments": 128
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "score": 424,
+    "by": "encyclopedism",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "comments": 305
   },
   {
-    "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
-    "score": 24,
-    "by": "lemonmint",
-    "url": "https://github.com/gfire-sigs/gvx",
+    "title": "State of AI 2026 by OpenRouter",
+    "score": 136,
+    "by": "vinhnx",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "comments": 42
+  },
+  {
+    "title": "Why I worry about superhuman AI persuasion",
+    "score": 14,
+    "by": "gmays",
+    "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+    "comments": 10
+  },
+  {
+    "title": "Ten years ago I asked HN for help",
+    "score": 1271,
+    "by": "throwAwayXYZ69",
+    "url": "",
+    "comments": 206
+  },
+  {
+    "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+    "score": 13,
+    "by": "nick_wolf",
+    "url": "https://github.com/riseandignite/minimail",
     "comments": 2
   },
   {
-    "title": "Ask HN: Is Learning a Waste of Time?",
-    "score": 101,
-    "by": "dylanhouli",
+    "title": "Ask HN: I'm burned out",
+    "score": 391,
+    "by": "allanmacgregor",
     "url": "",
-    "comments": 108
+    "comments": 210
   },
   {
-    "title": "Little Snitch 7 is available",
-    "score": 195,
-    "by": "gilmead",
-    "url": "https://www.obdev.at/products/littlesnitch/index.html",
-    "comments": 109
+    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+    "score": 667,
+    "by": "magoghm",
+    "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+    "comments": 635
   },
   {
-    "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
-    "score": 468,
-    "by": "jamesdwilson",
+    "title": "Show HN: FiiO Snowsky Disc player custom firmware",
+    "score": 23,
+    "by": "oleg_antonyan",
+    "url": "https://github.com/olegantonyan/discfw",
+    "comments": 6
+  },
+  {
+    "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+    "score": 64,
+    "by": "mheilemann",
+    "url": "https://norsewanderer.com/blog/BlogDSK7.html",
+    "comments": 31
+  },
+  {
+    "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
+    "score": 83,
+    "by": "_samt_",
     "url": "",
-    "comments": 139
+    "comments": 23
   },
   {
-    "title": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
-    "score": 4,
-    "by": "mateodelnorte",
-    "url": "https://github.com/gitkb/meta",
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "score": 472,
+    "by": "nonethewiser",
+    "url": "",
+    "comments": 422
+  },
+  {
+    "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+    "score": 9,
+    "by": "gmays",
+    "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
     "comments": 0
   },
   {
-    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-    "score": 228,
-    "by": "fbrusch",
-    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-    "comments": 89
-  },
-  {
-    "title": "Show HN: Low-Poly Version of Helsinki",
-    "score": 126,
-    "by": "wyozi",
-    "url": "https://helsinki.catjam.fi/",
-    "comments": 38
-  },
-  {
-    "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-    "score": 100,
-    "by": "cdrnsf",
-    "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
-    "comments": 67
-  },
-  {
-    "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
-    "score": 413,
-    "by": "lucamark",
-    "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
-    "comments": 172
-  },
-  {
-    "title": "Amazon Ergo vs. Claude: A Code Review Benchmark",
-    "score": 22,
-    "by": "eddfreitas",
-    "url": "https://kodus.io/en/amazon-ergo-vs-claude/",
-    "comments": 4
+    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+    "score": 8,
+    "by": "penneyd",
+    "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+    "comments": 5
   }
 ]
