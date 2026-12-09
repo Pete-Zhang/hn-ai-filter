@@ -1,93 +1,128 @@
 [
   {
-    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-    "score": 424,
-    "by": "encyclopedism",
-    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-    "comments": 305
+    "title": "After Oakland installed classroom air purifiers, kids missed less school",
+    "score": 109,
+    "by": "ceejayoz",
+    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+    "comments": 45
   },
   {
-    "title": "State of AI 2026 by OpenRouter",
-    "score": 136,
-    "by": "vinhnx",
-    "url": "https://openrouter.ai/state-of-ai/2026",
-    "comments": 42
+    "title": "Theta – A foundation model trained on neural network weights directly",
+    "score": 447,
+    "by": "goatley",
+    "url": "https://weightspacelabs.ai/theta/",
+    "comments": 155
   },
   {
-    "title": "Why I worry about superhuman AI persuasion",
+    "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+    "score": 393,
+    "by": "bigwheels",
+    "url": "https://twitter.com/i/trending/2130681329087906197",
+    "comments": 186
+  },
+  {
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "score": 236,
+    "by": "giuliomagnifico",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "comments": 87
+  },
+  {
+    "title": "Ask HN: What are the best resources/examples for writing well?",
+    "score": 219,
+    "by": "mobiuscog",
+    "url": "",
+    "comments": 163
+  },
+  {
+    "title": "Show HN: The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers",
     "score": 14,
-    "by": "gmays",
-    "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
-    "comments": 10
+    "by": "darajava",
+    "url": "https://thestickerkitchen.com",
+    "comments": 17
   },
   {
-    "title": "Ten years ago I asked HN for help",
-    "score": 1271,
-    "by": "throwAwayXYZ69",
-    "url": "",
-    "comments": 206
-  },
-  {
-    "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-    "score": 13,
-    "by": "nick_wolf",
-    "url": "https://github.com/riseandignite/minimail",
-    "comments": 2
-  },
-  {
-    "title": "Ask HN: I'm burned out",
-    "score": 391,
-    "by": "allanmacgregor",
-    "url": "",
-    "comments": 210
-  },
-  {
-    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-    "score": 667,
-    "by": "magoghm",
-    "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-    "comments": 635
-  },
-  {
-    "title": "Show HN: FiiO Snowsky Disc player custom firmware",
-    "score": 23,
-    "by": "oleg_antonyan",
-    "url": "https://github.com/olegantonyan/discfw",
-    "comments": 6
-  },
-  {
-    "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
-    "score": 64,
-    "by": "mheilemann",
-    "url": "https://norsewanderer.com/blog/BlogDSK7.html",
-    "comments": 31
-  },
-  {
-    "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
-    "score": 83,
-    "by": "_samt_",
-    "url": "",
-    "comments": 23
-  },
-  {
-    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-    "score": 472,
-    "by": "nonethewiser",
-    "url": "",
-    "comments": 422
-  },
-  {
-    "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+    "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
     "score": 9,
-    "by": "gmays",
-    "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+    "by": "johnbacus",
+    "url": "https://commonplace-technologies.github.io/kernel/testbed/",
     "comments": 0
   },
   {
-    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-    "score": 8,
-    "by": "penneyd",
-    "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-    "comments": 5
+    "title": "France bill would jail Monero and crypto-mixer users for five years",
+    "score": 212,
+    "by": "privacyishuman",
+    "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+    "comments": 186
+  },
+  {
+    "title": "Spaceballs: The New One – Teaser Trailer [video]",
+    "score": 21,
+    "by": "hackerbeat",
+    "url": "https://www.youtube.com/watch?v=ykEF7XkoZUY",
+    "comments": 6
+  },
+  {
+    "title": "Anthropic tries to block Claude from being used to crack security systems",
+    "score": 194,
+    "by": "geox",
+    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+    "comments": 186
+  },
+  {
+    "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+    "score": 486,
+    "by": "pierreneter",
+    "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+    "comments": 334
+  },
+  {
+    "title": "Ono-Sendai Cyberspace 7",
+    "score": 4,
+    "by": "bryanrasmussen",
+    "url": "https://runbeyondreality.com/",
+    "comments": 1
+  },
+  {
+    "title": "Airband: Keep AirPods in 48 kHz Stereo HFP while the microphone is active",
+    "score": 11,
+    "by": "nerdypepper",
+    "url": "https://tangled.org/kaeden.codes/airband",
+    "comments": 2
+  },
+  {
+    "title": "Claude Explore",
+    "score": 10,
+    "by": "qainsights",
+    "url": "https://claude.ai/explore",
+    "comments": 6
+  },
+  {
+    "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+    "score": 262,
+    "by": "qainsights",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+    "comments": 81
+  },
+  {
+    "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+    "score": 114,
+    "by": "mr_person",
+    "url": "https://daemonless.io/",
+    "comments": 14
+  },
+  {
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "score": 1077,
+    "by": "encyclopedism",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "comments": 664
+  },
+  {
+    "title": "How much water and electricity does AI use?",
+    "score": 79,
+    "by": "tedsanders",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+    "comments": 104
   }
 ]
