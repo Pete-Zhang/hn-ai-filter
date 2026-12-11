@@ -1,128 +1,58 @@
 [
   {
-    "title": "After Oakland installed classroom air purifiers, kids missed less school",
-    "score": 109,
-    "by": "ceejayoz",
-    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-    "comments": 45
-  },
-  {
-    "title": "Theta – A foundation model trained on neural network weights directly",
-    "score": 447,
-    "by": "goatley",
-    "url": "https://weightspacelabs.ai/theta/",
-    "comments": 155
-  },
-  {
-    "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-    "score": 393,
-    "by": "bigwheels",
-    "url": "https://twitter.com/i/trending/2130681329087906197",
-    "comments": 186
-  },
-  {
-    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-    "score": 236,
-    "by": "giuliomagnifico",
-    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-    "comments": 87
-  },
-  {
-    "title": "Ask HN: What are the best resources/examples for writing well?",
-    "score": 219,
-    "by": "mobiuscog",
-    "url": "",
-    "comments": 163
-  },
-  {
-    "title": "Show HN: The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers",
-    "score": 14,
-    "by": "darajava",
-    "url": "https://thestickerkitchen.com",
-    "comments": 17
-  },
-  {
-    "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
-    "score": 9,
-    "by": "johnbacus",
-    "url": "https://commonplace-technologies.github.io/kernel/testbed/",
+    "title": "Artex: AI autonomous penetration testing system",
+    "score": 4,
+    "by": "lobo_tuerto",
+    "url": "https://github.com/BaaRai/ARTEX",
     "comments": 0
   },
   {
-    "title": "France bill would jail Monero and crypto-mixer users for five years",
-    "score": 212,
-    "by": "privacyishuman",
-    "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
-    "comments": 186
+    "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+    "score": 253,
+    "by": "toomuchtodo",
+    "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+    "comments": 129
   },
   {
-    "title": "Spaceballs: The New One – Teaser Trailer [video]",
-    "score": 21,
-    "by": "hackerbeat",
-    "url": "https://www.youtube.com/watch?v=ykEF7XkoZUY",
-    "comments": 6
+    "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+    "score": 44,
+    "by": "atarus",
+    "url": "",
+    "comments": 31
   },
   {
-    "title": "Anthropic tries to block Claude from being used to crack security systems",
-    "score": 194,
-    "by": "geox",
-    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-    "comments": 186
+    "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+    "score": 330,
+    "by": "theanonymousone",
+    "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+    "comments": 193
   },
   {
-    "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
-    "score": 486,
-    "by": "pierreneter",
-    "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
-    "comments": 334
+    "title": "C# NATS: C# AI and distributed computing",
+    "score": 60,
+    "by": "northlondoner",
+    "url": "https://github.com/nats-io/nats.net",
+    "comments": 20
   },
   {
-    "title": "Ono-Sendai Cyberspace 7",
-    "score": 4,
-    "by": "bryanrasmussen",
-    "url": "https://runbeyondreality.com/",
-    "comments": 1
-  },
-  {
-    "title": "Airband: Keep AirPods in 48 kHz Stereo HFP while the microphone is active",
-    "score": 11,
-    "by": "nerdypepper",
-    "url": "https://tangled.org/kaeden.codes/airband",
+    "title": "Man detained by ICE for 2 years burns hands while doing electrical work",
+    "score": 10,
+    "by": "petethomas",
+    "url": "https://apnews.com/article/mississippi-ice-detention-facility-work-program-immigration-geo-group-corecivic-86676cf2839c56772af01f50de6aa32e",
     "comments": 2
   },
   {
-    "title": "Claude Explore",
-    "score": 10,
-    "by": "qainsights",
-    "url": "https://claude.ai/explore",
-    "comments": 6
+    "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+    "score": 191,
+    "by": "romania1",
+    "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+    "comments": 88
   },
   {
-    "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-    "score": 262,
-    "by": "qainsights",
-    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-    "comments": 81
-  },
-  {
-    "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-    "score": 114,
-    "by": "mr_person",
-    "url": "https://daemonless.io/",
-    "comments": 14
-  },
-  {
-    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-    "score": 1077,
-    "by": "encyclopedism",
-    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-    "comments": 664
-  },
-  {
-    "title": "How much water and electricity does AI use?",
-    "score": 79,
-    "by": "tedsanders",
-    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-    "comments": 104
+    "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+    "score": 130,
+    "by": "ilyaster",
+    "url": "",
+    "comments": 130
   }
 ]
