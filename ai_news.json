@@ -1,100 +1,100 @@
 [
   {
-    "title": "OpenFace – A permanent archive for open-source AI models",
-    "score": 860,
-    "by": "RachelF",
-    "url": "https://openface.co/",
-    "comments": 176
+    "title": "A Brain Tumor Patient's Journey",
+    "score": 52,
+    "by": "sebg",
+    "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+    "comments": 6
   },
   {
-    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-    "score": 201,
-    "by": "waximabbax",
-    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-    "comments": 72
+    "title": "Critical security update in Home Assistant 2026.12.2",
+    "score": 128,
+    "by": "coryalthoff",
+    "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+    "comments": 117
   },
   {
-    "title": "France's first electronic instrument library to open in Saint-Denis",
-    "score": 12,
-    "by": "alberto-m",
-    "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
-    "comments": 0
-  },
-  {
-    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-    "score": 1791,
-    "by": "theorchid",
-    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-    "comments": 883
-  },
-  {
-    "title": "Ask HN: Technical books for learning AI?",
-    "score": 104,
-    "by": "Hack3r1729",
+    "title": "Ask HN: What are your favorite niche books?",
+    "score": 183,
+    "by": "Rocka24",
     "url": "",
-    "comments": 77
+    "comments": 239
   },
   {
-    "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-    "score": 325,
-    "by": "tosh",
-    "url": "https://twitter.com/jcenters/status/2131159012800626885",
-    "comments": 242
+    "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+    "score": 45,
+    "by": "tuct",
+    "url": "https://github.com/tuct/alpstuga-esphome",
+    "comments": 15
   },
   {
-    "title": "What insurance claims say about Waymo safety",
-    "score": 180,
-    "by": "Animats",
-    "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
-    "comments": 172
-  },
-  {
-    "title": "Is your son an open source AI hacker?",
-    "score": 1089,
-    "by": "lxe",
-    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-    "comments": 191
-  },
-  {
-    "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
-    "score": 18,
-    "by": "goldenarm",
-    "url": "https://github.com/arnaudsm/Relecture",
-    "comments": 5
-  },
-  {
-    "title": "Tensordyne is making AI more efficient using logarithms",
-    "score": 85,
-    "by": "JumpCrisscross",
-    "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
-    "comments": 16
-  },
-  {
-    "title": "I'm back to daily-driving a BlackBerry, kind of",
-    "score": 121,
-    "by": "evakhoury",
-    "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
-    "comments": 64
-  },
-  {
-    "title": "Show HN: My experiment in adapting HackerTube's model to other fields",
-    "score": 10,
-    "by": "cdavies888",
-    "url": "https://producertube.org/",
-    "comments": 4
-  },
-  {
-    "title": "AI is about to bestow income inequality we've never seen before",
-    "score": 17,
-    "by": "tejohnso",
-    "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-    "comments": 8
-  },
-  {
-    "title": "'This is torture': MS residents describe toll of living near xAI data center",
-    "score": 15,
-    "by": "cebert",
-    "url": "https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center",
+    "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+    "score": 6,
+    "by": "scuppernong",
+    "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
     "comments": 1
+  },
+  {
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "score": 65,
+    "by": "serdemozkan",
+    "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+    "comments": 26
+  },
+  {
+    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "score": 7,
+    "by": "pelican0",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "comments": 1
+  },
+  {
+    "title": "Show HN: No Slop UI",
+    "score": 79,
+    "by": "LeoStehlik",
+    "url": "https://no-slop-ui.dev/",
+    "comments": 57
+  },
+  {
+    "title": "At the Mountains of Madness",
+    "score": 17,
+    "by": "jcbhmr",
+    "url": "https://antithesis.com/blog/madness/",
+    "comments": 3
+  },
+  {
+    "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+    "score": 99,
+    "by": "ColinWright",
+    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+    "comments": 53
+  },
+  {
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "score": 693,
+    "by": "LatentFox",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "comments": 198
+  },
+  {
+    "title": "Railway Websites: host static sites for free",
+    "score": 51,
+    "by": "4d66ba06",
+    "url": "https://blog.railway.com/p/railway-websites",
+    "comments": 15
+  },
+  {
+    "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+    "score": 81,
+    "by": "memjay",
+    "url": "",
+    "comments": 108
+  },
+  {
+    "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+    "score": 16,
+    "by": "thoughtpeddler",
+    "url": "https://twitter.com/kjaved_/status/2131425163702874339",
+    "comments": 3
   }
 ]
