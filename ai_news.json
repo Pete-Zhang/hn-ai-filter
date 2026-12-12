@@ -1,58 +1,100 @@
 [
   {
-    "title": "Artex: AI autonomous penetration testing system",
-    "score": 4,
-    "by": "lobo_tuerto",
-    "url": "https://github.com/BaaRai/ARTEX",
+    "title": "OpenFace – A permanent archive for open-source AI models",
+    "score": 860,
+    "by": "RachelF",
+    "url": "https://openface.co/",
+    "comments": 176
+  },
+  {
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "score": 201,
+    "by": "waximabbax",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "comments": 72
+  },
+  {
+    "title": "France's first electronic instrument library to open in Saint-Denis",
+    "score": 12,
+    "by": "alberto-m",
+    "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
     "comments": 0
   },
   {
-    "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-    "score": 253,
-    "by": "toomuchtodo",
-    "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
-    "comments": 129
+    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "score": 1791,
+    "by": "theorchid",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "comments": 883
   },
   {
-    "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-    "score": 44,
-    "by": "atarus",
+    "title": "Ask HN: Technical books for learning AI?",
+    "score": 104,
+    "by": "Hack3r1729",
     "url": "",
-    "comments": 31
+    "comments": 77
   },
   {
-    "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-    "score": 330,
-    "by": "theanonymousone",
-    "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-    "comments": 193
+    "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+    "score": 325,
+    "by": "tosh",
+    "url": "https://twitter.com/jcenters/status/2131159012800626885",
+    "comments": 242
   },
   {
-    "title": "C# NATS: C# AI and distributed computing",
-    "score": 60,
-    "by": "northlondoner",
-    "url": "https://github.com/nats-io/nats.net",
-    "comments": 20
+    "title": "What insurance claims say about Waymo safety",
+    "score": 180,
+    "by": "Animats",
+    "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+    "comments": 172
   },
   {
-    "title": "Man detained by ICE for 2 years burns hands while doing electrical work",
+    "title": "Is your son an open source AI hacker?",
+    "score": 1089,
+    "by": "lxe",
+    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "comments": 191
+  },
+  {
+    "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
+    "score": 18,
+    "by": "goldenarm",
+    "url": "https://github.com/arnaudsm/Relecture",
+    "comments": 5
+  },
+  {
+    "title": "Tensordyne is making AI more efficient using logarithms",
+    "score": 85,
+    "by": "JumpCrisscross",
+    "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
+    "comments": 16
+  },
+  {
+    "title": "I'm back to daily-driving a BlackBerry, kind of",
+    "score": 121,
+    "by": "evakhoury",
+    "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
+    "comments": 64
+  },
+  {
+    "title": "Show HN: My experiment in adapting HackerTube's model to other fields",
     "score": 10,
-    "by": "petethomas",
-    "url": "https://apnews.com/article/mississippi-ice-detention-facility-work-program-immigration-geo-group-corecivic-86676cf2839c56772af01f50de6aa32e",
-    "comments": 2
+    "by": "cdavies888",
+    "url": "https://producertube.org/",
+    "comments": 4
   },
   {
-    "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-    "score": 191,
-    "by": "romania1",
-    "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-    "comments": 88
+    "title": "AI is about to bestow income inequality we've never seen before",
+    "score": 17,
+    "by": "tejohnso",
+    "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+    "comments": 8
   },
   {
-    "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-    "score": 130,
-    "by": "ilyaster",
-    "url": "",
-    "comments": 130
+    "title": "'This is torture': MS residents describe toll of living near xAI data center",
+    "score": 15,
+    "by": "cebert",
+    "url": "https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center",
+    "comments": 1
   }
 ]
