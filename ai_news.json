@@ -1,51 +1,65 @@
 [
   {
-    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-    "score": 330,
-    "by": "xnx",
-    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-    "comments": 102
+    "title": "Haiku Activity and Contract Report, November 2026",
+    "score": 39,
+    "by": "renehsz",
+    "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+    "comments": 8
   },
   {
-    "title": "AI is writing the equivalent of the public internet every 15 days",
-    "score": 284,
-    "by": "theanonymousone",
-    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-    "comments": 215
+    "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+    "score": 51,
+    "by": "slopinthebag",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+    "comments": 47
   },
   {
-    "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-    "score": 1,
-    "by": "rooppal",
-    "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-    "comments": 0
+    "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+    "score": 112,
+    "by": "ilamont",
+    "url": "https://twitter.com/paulg/status/2132515722815316160",
+    "comments": 129
   },
   {
-    "title": "TldrTLS: TLS in Plain English",
-    "score": 14,
-    "by": "vinhnx",
-    "url": "https://tldrtls.com/",
-    "comments": 4
+    "title": "Ask HN: How do you deal with AI anxiety?",
+    "score": 584,
+    "by": "JacquesLRB",
+    "url": "",
+    "comments": 679
   },
   {
-    "title": "OpenDNS Service Unavailable to Users in Belgium",
-    "score": 12,
-    "by": "mritzmann",
-    "url": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519",
-    "comments": 3
+    "title": "Show HN: Grad – open-source post-training stack for developers",
+    "score": 173,
+    "by": "james_impliu",
+    "url": "https://github.com/gradiated/grad",
+    "comments": 16
   },
   {
-    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+    "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+    "score": 66,
+    "by": "4architmehta",
+    "url": "https://agentjam.com",
+    "comments": 38
+  },
+  {
+    "title": "How AI is impacting Math 55 at Harvard",
     "score": 86,
-    "by": "Anon84",
-    "url": "https://www.air.security/blog-posts/ai-hulud",
-    "comments": 49
+    "by": "jeffhwang",
+    "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+    "comments": 97
   },
   {
-    "title": "Kaiser nurses set to strike over AI",
-    "score": 17,
-    "by": "Betelbuddy",
-    "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
-    "comments": 5
+    "title": "Brazil's Nubank will provide an MCP server for AI agents",
+    "score": 7,
+    "by": "vilasa",
+    "url": "https://nu-mcp.nubank.com.br/?lang=en",
+    "comments": 1
+  },
+  {
+    "title": "Generating Images Without Neural Networks: A Probabilistic Approach",
+    "score": 60,
+    "by": "relaxyoureloved",
+    "url": "https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69",
+    "comments": 6
   }
 ]
