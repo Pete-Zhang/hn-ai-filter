@@ -1,65 +1,72 @@
 [
   {
-    "title": "Haiku Activity and Contract Report, November 2026",
-    "score": 39,
-    "by": "renehsz",
-    "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-    "comments": 8
+    "title": "Gemini Decision 2",
+    "score": 243,
+    "by": "ravenical",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "comments": 84
   },
   {
-    "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-    "score": 51,
-    "by": "slopinthebag",
-    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-    "comments": 47
+    "title": "AI was cheap until we couldn't work without it",
+    "score": 103,
+    "by": "syntheticheart",
+    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+    "comments": 155
   },
   {
-    "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-    "score": 112,
-    "by": "ilamont",
-    "url": "https://twitter.com/paulg/status/2132515722815316160",
-    "comments": 129
+    "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+    "score": 36,
+    "by": "jonbaer",
+    "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+    "comments": 33
   },
   {
-    "title": "Ask HN: How do you deal with AI anxiety?",
-    "score": 584,
-    "by": "JacquesLRB",
+    "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+    "score": 102,
+    "by": "windsor",
     "url": "",
-    "comments": 679
+    "comments": 52
   },
   {
-    "title": "Show HN: Grad – open-source post-training stack for developers",
-    "score": 173,
-    "by": "james_impliu",
-    "url": "https://github.com/gradiated/grad",
-    "comments": 16
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "score": 175,
+    "by": "jo3_l",
+    "url": "https://jo3-l.dev/posts/chonky-sdk/",
+    "comments": 105
   },
   {
-    "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-    "score": 66,
-    "by": "4architmehta",
-    "url": "https://agentjam.com",
-    "comments": 38
+    "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+    "score": 249,
+    "by": "ex-aws-dude",
+    "url": "",
+    "comments": 226
   },
   {
-    "title": "How AI is impacting Math 55 at Harvard",
-    "score": 86,
-    "by": "jeffhwang",
-    "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
-    "comments": 97
+    "title": "Ask HN: Is Hacker News getting slower?",
+    "score": 205,
+    "by": "ijidak",
+    "url": "",
+    "comments": 115
   },
   {
-    "title": "Brazil's Nubank will provide an MCP server for AI agents",
-    "score": 7,
-    "by": "vilasa",
-    "url": "https://nu-mcp.nubank.com.br/?lang=en",
-    "comments": 1
+    "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+    "score": 172,
+    "by": "1659447091",
+    "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+    "comments": 77
   },
   {
-    "title": "Generating Images Without Neural Networks: A Probabilistic Approach",
-    "score": 60,
-    "by": "relaxyoureloved",
-    "url": "https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69",
-    "comments": 6
+    "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
+    "score": 61,
+    "by": "tokepi",
+    "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
+    "comments": 48
+  },
+  {
+    "title": "Ask HN: How do I stop getting dumber",
+    "score": 582,
+    "by": "akapadia4",
+    "url": "",
+    "comments": 425
   }
 ]
