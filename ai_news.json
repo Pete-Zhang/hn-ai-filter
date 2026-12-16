@@ -1,72 +1,93 @@
 [
   {
+    "title": "Allstate has been attacked almost continuously by AI tools",
+    "score": 206,
+    "by": "deroe",
+    "url": "https://www.allstate.com/serviceupdate",
+    "comments": 138
+  },
+  {
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "score": 221,
+    "by": "alfanick",
+    "url": "https://github.com/saadkamal/opensky",
+    "comments": 67
+  },
+  {
+    "title": "AI undermines decades of research on effective problem solving",
+    "score": 87,
+    "by": "eigenBasis",
+    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+    "comments": 35
+  },
+  {
+    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "score": 315,
+    "by": "malshe",
+    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+    "comments": 103
+  },
+  {
+    "title": "LoomNano: Three tiny transformers you can train from scratch",
+    "score": 9,
+    "by": "kfrancesco1",
+    "url": "https://github.com/kaicianflone/LoomNano",
+    "comments": 0
+  },
+  {
+    "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+    "score": 93,
+    "by": "speckx",
+    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+    "comments": 91
+  },
+  {
+    "title": "OpenAI: Dynamic Weird Machine Programming",
+    "score": 77,
+    "by": "notfried",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+    "comments": 43
+  },
+  {
+    "title": "AI attack tools are making margin calls on tech debt",
+    "score": 435,
+    "by": "notfried",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "comments": 261
+  },
+  {
+    "title": "Why is there such glee for AI subsuming humanity?",
+    "score": 48,
+    "by": "bubblegumcrisis",
+    "url": "",
+    "comments": 47
+  },
+  {
     "title": "Gemini Decision 2",
-    "score": 243,
+    "score": 582,
     "by": "ravenical",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "comments": 84
+    "comments": 171
   },
   {
     "title": "AI was cheap until we couldn't work without it",
-    "score": 103,
+    "score": 360,
     "by": "syntheticheart",
     "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-    "comments": 155
-  },
-  {
-    "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
-    "score": 36,
-    "by": "jonbaer",
-    "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-    "comments": 33
-  },
-  {
-    "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-    "score": 102,
-    "by": "windsor",
-    "url": "",
-    "comments": 52
+    "comments": 415
   },
   {
     "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-    "score": 175,
+    "score": 243,
     "by": "jo3_l",
     "url": "https://jo3-l.dev/posts/chonky-sdk/",
-    "comments": 105
+    "comments": 123
   },
   {
-    "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-    "score": 249,
-    "by": "ex-aws-dude",
-    "url": "",
-    "comments": 226
-  },
-  {
-    "title": "Ask HN: Is Hacker News getting slower?",
-    "score": 205,
-    "by": "ijidak",
-    "url": "",
-    "comments": 115
-  },
-  {
-    "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
-    "score": 172,
-    "by": "1659447091",
-    "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
-    "comments": 77
-  },
-  {
-    "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
-    "score": 61,
-    "by": "tokepi",
-    "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
-    "comments": 48
-  },
-  {
-    "title": "Ask HN: How do I stop getting dumber",
-    "score": 582,
-    "by": "akapadia4",
-    "url": "",
-    "comments": 425
+    "title": "World leaders warn of AI-driven catastrophe within months, possibly weeks",
+    "score": 6,
+    "by": "Fervicus",
+    "url": "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/",
+    "comments": 0
   }
 ]
