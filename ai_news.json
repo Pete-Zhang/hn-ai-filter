@@ -1,93 +1,79 @@
 [
   {
-    "title": "Allstate has been attacked almost continuously by AI tools",
-    "score": 206,
-    "by": "deroe",
-    "url": "https://www.allstate.com/serviceupdate",
-    "comments": 138
+    "title": "Thailand to charge $13 entry fee",
+    "score": 73,
+    "by": "hirako2000",
+    "url": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
+    "comments": 65
   },
   {
-    "title": "Opensky – Open-source alternative to OpenAI Skydive",
-    "score": 221,
-    "by": "alfanick",
-    "url": "https://github.com/saadkamal/opensky",
-    "comments": 67
+    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+    "score": 2109,
+    "by": "slopinthebag",
+    "url": "",
+    "comments": 840
+  },
+  {
+    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+    "score": 399,
+    "by": "busssard",
+    "url": "",
+    "comments": 178
+  },
+  {
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "score": 382,
+    "by": "pmandelstein",
+    "url": "https://wisdomtable.ai/",
+    "comments": 110
   },
   {
     "title": "AI undermines decades of research on effective problem solving",
-    "score": 87,
+    "score": 561,
     "by": "eigenBasis",
     "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-    "comments": 35
+    "comments": 233
   },
   {
-    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "score": 315,
-    "by": "malshe",
-    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-    "comments": 103
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "score": 566,
+    "by": "alfanick",
+    "url": "https://github.com/saadkamal/opensky",
+    "comments": 149
   },
   {
-    "title": "LoomNano: Three tiny transformers you can train from scratch",
-    "score": 9,
-    "by": "kfrancesco1",
-    "url": "https://github.com/kaicianflone/LoomNano",
-    "comments": 0
+    "title": "Allstate has been attacked almost continuously by AI tools",
+    "score": 534,
+    "by": "deroe",
+    "url": "https://www.allstate.com/serviceupdate",
+    "comments": 387
   },
   {
-    "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-    "score": 93,
-    "by": "speckx",
-    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-    "comments": 91
+    "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+    "score": 181,
+    "by": "xavdid",
+    "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+    "comments": 49
   },
   {
-    "title": "OpenAI: Dynamic Weird Machine Programming",
-    "score": 77,
-    "by": "notfried",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming/",
-    "comments": 43
+    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+    "score": 172,
+    "by": "throwway262515",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+    "comments": 124
   },
   {
-    "title": "AI attack tools are making margin calls on tech debt",
-    "score": 435,
-    "by": "notfried",
-    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "comments": 261
+    "title": "Rilke in Spain and the Spirit World",
+    "score": 46,
+    "by": "Letterui",
+    "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
+    "comments": 1
   },
   {
-    "title": "Why is there such glee for AI subsuming humanity?",
-    "score": 48,
-    "by": "bubblegumcrisis",
-    "url": "",
-    "comments": 47
-  },
-  {
-    "title": "Gemini Decision 2",
-    "score": 582,
-    "by": "ravenical",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "comments": 171
-  },
-  {
-    "title": "AI was cheap until we couldn't work without it",
-    "score": 360,
-    "by": "syntheticheart",
-    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-    "comments": 415
-  },
-  {
-    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-    "score": 243,
-    "by": "jo3_l",
-    "url": "https://jo3-l.dev/posts/chonky-sdk/",
-    "comments": 123
-  },
-  {
-    "title": "World leaders warn of AI-driven catastrophe within months, possibly weeks",
-    "score": 6,
-    "by": "Fervicus",
-    "url": "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/",
+    "title": "Claude started blocking family history DNA research",
+    "score": 4,
+    "by": "cft",
+    "url": "https://www.reddit.com/r/claude/s/7DUn5Mtcie",
     "comments": 0
   }
 ]
