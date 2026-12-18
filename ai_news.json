@@ -1,79 +1,93 @@
 [
   {
-    "title": "Thailand to charge $13 entry fee",
-    "score": 73,
-    "by": "hirako2000",
-    "url": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
-    "comments": 65
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "score": 230,
+    "by": "matt_d",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "comments": 87
   },
   {
-    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-    "score": 2109,
-    "by": "slopinthebag",
+    "title": "Ask HN: Should HN have its own /meet page?",
+    "score": 93,
+    "by": "sirobg",
     "url": "",
-    "comments": 840
+    "comments": 56
   },
   {
-    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-    "score": 399,
-    "by": "busssard",
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "score": 182,
+    "by": "bigwhite",
+    "url": "https://github.com/web-casa/divemakeup",
+    "comments": 91
+  },
+  {
+    "title": "Gmail \"Send as\" for third-party accounts is staying",
+    "score": 384,
+    "by": "nreece",
+    "url": "https://support.google.com/mail/answer/17101213?hl=en",
+    "comments": 160
+  },
+  {
+    "title": "Unshredding the Epstein Files",
+    "score": 792,
+    "by": "dvrp",
+    "url": "https://thijs.net/posts/epstein-files-unshredded",
+    "comments": 288
+  },
+  {
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "score": 520,
+    "by": "mkmk",
+    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "comments": 249
+  },
+  {
+    "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+    "score": 95,
+    "by": "Philpax",
+    "url": "https://www.gr.inc/releases/relic",
+    "comments": 36
+  },
+  {
+    "title": "Pangram Bounty Claimed",
+    "score": 271,
+    "by": "Philpax",
+    "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+    "comments": 209
+  },
+  {
+    "title": "Claude Conjectures",
+    "score": 634,
+    "by": "acossta",
+    "url": "https://www.anthropic.com/conjectures",
+    "comments": 376
+  },
+  {
+    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+    "score": 744,
+    "by": "natezwe",
     "url": "",
-    "comments": 178
+    "comments": 302
   },
   {
-    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-    "score": 382,
-    "by": "pmandelstein",
-    "url": "https://wisdomtable.ai/",
-    "comments": 110
+    "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+    "score": 37,
+    "by": "robtherobber",
+    "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+    "comments": 19
   },
   {
-    "title": "AI undermines decades of research on effective problem solving",
-    "score": 561,
-    "by": "eigenBasis",
-    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-    "comments": 233
+    "title": "macOS securityd hands the System keychain master key to any process",
+    "score": 91,
+    "by": "capncleaver",
+    "url": "https://seriot.ch/security/macos_securityd_system.html",
+    "comments": 22
   },
   {
-    "title": "Opensky – Open-source alternative to OpenAI Skydive",
-    "score": 566,
-    "by": "alfanick",
-    "url": "https://github.com/saadkamal/opensky",
-    "comments": 149
-  },
-  {
-    "title": "Allstate has been attacked almost continuously by AI tools",
-    "score": 534,
-    "by": "deroe",
-    "url": "https://www.allstate.com/serviceupdate",
-    "comments": 387
-  },
-  {
-    "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
-    "score": 181,
-    "by": "xavdid",
-    "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
-    "comments": 49
-  },
-  {
-    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-    "score": 172,
-    "by": "throwway262515",
-    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-    "comments": 124
-  },
-  {
-    "title": "Rilke in Spain and the Spirit World",
-    "score": 46,
-    "by": "Letterui",
-    "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
-    "comments": 1
-  },
-  {
-    "title": "Claude started blocking family history DNA research",
-    "score": 4,
-    "by": "cft",
-    "url": "https://www.reddit.com/r/claude/s/7DUn5Mtcie",
-    "comments": 0
+    "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+    "score": 56,
+    "by": "sidharthkmenon",
+    "url": "https://whiteboard.build/",
+    "comments": 22
   }
 ]
