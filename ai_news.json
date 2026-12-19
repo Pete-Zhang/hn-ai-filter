@@ -1,93 +1,65 @@
 [
   {
-    "title": "Lies, Damned Lies, and AI Benchmarks",
-    "score": 230,
-    "by": "matt_d",
-    "url": "https://hamel.dev/blog/posts/benchmarks/",
-    "comments": 87
+    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+    "score": 470,
+    "by": "0-day",
+    "url": "",
+    "comments": 110
+  },
+  {
+    "title": "Ask HN: How can one help improve open models?",
+    "score": 309,
+    "by": "qwertyforce",
+    "url": "",
+    "comments": 106
+  },
+  {
+    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+    "score": 322,
+    "by": "rendx",
+    "url": "https://github.com/emberian/swarmholler",
+    "comments": 26
+  },
+  {
+    "title": "Expanding our safeguards on AI research",
+    "score": 593,
+    "by": "surprisetalk",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "comments": 618
+  },
+  {
+    "title": "Show HN: ML News – Hacker News for machine learning related content",
+    "score": 21,
+    "by": "FailMore",
+    "url": "https://mlnews.fyi/",
+    "comments": 15
+  },
+  {
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "score": 3,
+    "by": "pseudolus",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "comments": 0
+  },
+  {
+    "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+    "score": 9,
+    "by": "u1hcw9nx",
+    "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+    "comments": 1
+  },
+  {
+    "title": "Linux Kernel contributor claims hack of his phone by state hackers",
+    "score": 11,
+    "by": "dolmen",
+    "url": "https://lwn.net/Articles/1105942/",
+    "comments": 5
   },
   {
     "title": "Ask HN: Should HN have its own /meet page?",
-    "score": 93,
+    "score": 358,
     "by": "sirobg",
     "url": "",
-    "comments": 56
-  },
-  {
-    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-    "score": 182,
-    "by": "bigwhite",
-    "url": "https://github.com/web-casa/divemakeup",
-    "comments": 91
-  },
-  {
-    "title": "Gmail \"Send as\" for third-party accounts is staying",
-    "score": 384,
-    "by": "nreece",
-    "url": "https://support.google.com/mail/answer/17101213?hl=en",
-    "comments": 160
-  },
-  {
-    "title": "Unshredding the Epstein Files",
-    "score": 792,
-    "by": "dvrp",
-    "url": "https://thijs.net/posts/epstein-files-unshredded",
-    "comments": 288
-  },
-  {
-    "title": "1Password autofill leaked name, email and partial card numbers",
-    "score": 520,
-    "by": "mkmk",
-    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-    "comments": 249
-  },
-  {
-    "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-    "score": 95,
-    "by": "Philpax",
-    "url": "https://www.gr.inc/releases/relic",
-    "comments": 36
-  },
-  {
-    "title": "Pangram Bounty Claimed",
-    "score": 271,
-    "by": "Philpax",
-    "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-    "comments": 209
-  },
-  {
-    "title": "Claude Conjectures",
-    "score": 634,
-    "by": "acossta",
-    "url": "https://www.anthropic.com/conjectures",
-    "comments": 376
-  },
-  {
-    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-    "score": 744,
-    "by": "natezwe",
-    "url": "",
-    "comments": 302
-  },
-  {
-    "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-    "score": 37,
-    "by": "robtherobber",
-    "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
-    "comments": 19
-  },
-  {
-    "title": "macOS securityd hands the System keychain master key to any process",
-    "score": 91,
-    "by": "capncleaver",
-    "url": "https://seriot.ch/security/macos_securityd_system.html",
-    "comments": 22
-  },
-  {
-    "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-    "score": 56,
-    "by": "sidharthkmenon",
-    "url": "https://whiteboard.build/",
-    "comments": 22
+    "comments": 144
   }
 ]
