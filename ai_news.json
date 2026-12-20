@@ -1,65 +1,86 @@
 [
   {
-    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-    "score": 470,
-    "by": "0-day",
+    "title": "Show HN: A web browser for going down rabbit holes",
+    "score": 146,
+    "by": "johndamaia",
     "url": "",
-    "comments": 110
+    "comments": 76
   },
   {
-    "title": "Ask HN: How can one help improve open models?",
-    "score": 309,
-    "by": "qwertyforce",
+    "title": "The reconstructed Simula 1986 standard is now available",
+    "score": 108,
+    "by": "Rochus",
     "url": "",
-    "comments": 106
+    "comments": 8
   },
   {
-    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-    "score": 322,
-    "by": "rendx",
-    "url": "https://github.com/emberian/swarmholler",
-    "comments": 26
+    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+    "score": 1598,
+    "by": "f6v",
+    "url": "",
+    "comments": 485
   },
   {
-    "title": "Expanding our safeguards on AI research",
-    "score": 593,
-    "by": "surprisetalk",
-    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "comments": 618
+    "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+    "score": 302,
+    "by": "aghuang",
+    "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "comments": 241
   },
   {
-    "title": "Show HN: ML News – Hacker News for machine learning related content",
-    "score": 21,
-    "by": "FailMore",
-    "url": "https://mlnews.fyi/",
-    "comments": 15
+    "title": "Don't pay Claude API rates",
+    "score": 847,
+    "by": "lukasschwab",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "comments": 394
   },
   {
-    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-    "score": 3,
-    "by": "pseudolus",
-    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-    "comments": 0
+    "title": "City Wikis could make the internet kinda fun again",
+    "score": 315,
+    "by": "cookmeplox",
+    "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "comments": 108
   },
   {
-    "title": "Claude Conjectures copies unpublished results, and presents them as its own",
-    "score": 9,
-    "by": "u1hcw9nx",
-    "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
-    "comments": 1
-  },
-  {
-    "title": "Linux Kernel contributor claims hack of his phone by state hackers",
-    "score": 11,
-    "by": "dolmen",
-    "url": "https://lwn.net/Articles/1105942/",
+    "title": "Can Archives Remain Open in the Age of AI?",
+    "score": 24,
+    "by": "iamank",
+    "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
     "comments": 5
   },
   {
-    "title": "Ask HN: Should HN have its own /meet page?",
-    "score": 358,
-    "by": "sirobg",
+    "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+    "score": 126,
+    "by": "embedding-shape",
+    "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+    "comments": 9
+  },
+  {
+    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "score": 1986,
+    "by": "grej",
+    "url": "https://github.com/the-shop/mitnc",
+    "comments": 471
+  },
+  {
+    "title": "A Genetics Firm Said It Recreated Extinct Dire Wolves. What Really  Happened",
+    "score": 10,
+    "by": "pseudolus",
+    "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+    "comments": 1
+  },
+  {
+    "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+    "score": 740,
+    "by": "neya",
     "url": "",
-    "comments": 144
+    "comments": 126
+  },
+  {
+    "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+    "score": 85,
+    "by": "dantyti",
+    "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+    "comments": 35
   }
 ]
