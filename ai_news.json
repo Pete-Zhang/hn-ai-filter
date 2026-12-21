@@ -1,86 +1,51 @@
 [
   {
-    "title": "Show HN: A web browser for going down rabbit holes",
-    "score": 146,
-    "by": "johndamaia",
-    "url": "",
-    "comments": 76
+    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+    "score": 206,
+    "by": "frostbyte7",
+    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+    "comments": 70
   },
   {
-    "title": "The reconstructed Simula 1986 standard is now available",
-    "score": 108,
-    "by": "Rochus",
-    "url": "",
-    "comments": 8
+    "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+    "score": 11,
+    "by": "giuliomagnifico",
+    "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+    "comments": 3
   },
   {
-    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-    "score": 1598,
-    "by": "f6v",
-    "url": "",
-    "comments": 485
+    "title": "OpenAI Voyager",
+    "score": 366,
+    "by": "thm",
+    "url": "https://openai.com/index/voyager/",
+    "comments": 269
   },
   {
-    "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-    "score": 302,
-    "by": "aghuang",
-    "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-    "comments": 241
+    "title": "I am not afraid for the future of mathematics",
+    "score": 102,
+    "by": "fcse",
+    "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+    "comments": 81
   },
   {
-    "title": "Don't pay Claude API rates",
-    "score": 847,
-    "by": "lukasschwab",
-    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "comments": 394
+    "title": "Good Rag: Typography details and meticulous typesetting",
+    "score": 80,
+    "by": "hn-aarvin",
+    "url": "https://goodrag.design/",
+    "comments": 26
   },
   {
-    "title": "City Wikis could make the internet kinda fun again",
-    "score": 315,
-    "by": "cookmeplox",
-    "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-    "comments": 108
+    "title": "Unexpected goal drift during use of an internal model",
+    "score": 504,
+    "by": "hatgfx",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "comments": 526
   },
   {
-    "title": "Can Archives Remain Open in the Age of AI?",
-    "score": 24,
-    "by": "iamank",
-    "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-    "comments": 5
-  },
-  {
-    "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-    "score": 126,
-    "by": "embedding-shape",
-    "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-    "comments": 9
-  },
-  {
-    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-    "score": 1986,
-    "by": "grej",
-    "url": "https://github.com/the-shop/mitnc",
-    "comments": 471
-  },
-  {
-    "title": "A Genetics Firm Said It Recreated Extinct Dire Wolves. What Really  Happened",
-    "score": 10,
-    "by": "pseudolus",
-    "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-    "comments": 1
-  },
-  {
-    "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-    "score": 740,
-    "by": "neya",
-    "url": "",
-    "comments": 126
-  },
-  {
-    "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-    "score": 85,
-    "by": "dantyti",
-    "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-    "comments": 35
+    "title": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM",
+    "score": 28,
+    "by": "sbking",
+    "url": "https://forkscript.com/",
+    "comments": 7
   }
 ]
