@@ -1,51 +1,100 @@
 [
   {
-    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-    "score": 206,
-    "by": "frostbyte7",
-    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-    "comments": 70
+    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "score": 1248,
+    "by": "hoodied",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "comments": 358
   },
   {
-    "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-    "score": 11,
-    "by": "giuliomagnifico",
-    "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+    "score": 857,
+    "by": "pif",
+    "url": "",
+    "comments": 369
+  },
+  {
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "score": 778,
+    "by": "fnoef",
+    "url": "",
+    "comments": 345
+  },
+  {
+    "title": "Opus 5.6 and Sonnet 5.6",
+    "score": 1249,
+    "by": "_hmj",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "comments": 1334
+  },
+  {
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "score": 619,
+    "by": "acossta",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "comments": 96
+  },
+  {
+    "title": "Astra Refuses to Write Code",
+    "score": 195,
+    "by": "8lamaster8",
+    "url": "",
+    "comments": 79
+  },
+  {
+    "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+    "score": 275,
+    "by": "janmo",
+    "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+    "comments": 45
+  },
+  {
+    "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+    "score": 8,
+    "by": "prototo3",
+    "url": "https://apollo.rokas.dev/",
+    "comments": 6
+  },
+  {
+    "title": "26,435 numbers: how small a neural TTS can get",
+    "score": 17,
+    "by": "theanonymousone",
+    "url": "https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/",
+    "comments": 2
+  },
+  {
+    "title": "Please Stop Talking to Me with AI",
+    "score": 19,
+    "by": "ndr",
+    "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
     "comments": 3
   },
   {
-    "title": "OpenAI Voyager",
-    "score": 366,
-    "by": "thm",
-    "url": "https://openai.com/index/voyager/",
-    "comments": 269
+    "title": "Apple Container (2025)",
+    "score": 249,
+    "by": "based2",
+    "url": "https://github.com/apple/container",
+    "comments": 58
   },
   {
-    "title": "I am not afraid for the future of mathematics",
-    "score": 102,
-    "by": "fcse",
-    "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-    "comments": 81
+    "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+    "score": 118,
+    "by": "kristopolous",
+    "url": "https://github.com/day50-dev/unrefuse",
+    "comments": 20
   },
   {
-    "title": "Good Rag: Typography details and meticulous typesetting",
-    "score": 80,
-    "by": "hn-aarvin",
-    "url": "https://goodrag.design/",
-    "comments": 26
+    "title": "Vending-Bench 3",
+    "score": 165,
+    "by": "lukaspetersson",
+    "url": "https://andonlabs.com/evals/vending-bench-3",
+    "comments": 46
   },
   {
-    "title": "Unexpected goal drift during use of an internal model",
-    "score": 504,
-    "by": "hatgfx",
-    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-    "comments": 526
-  },
-  {
-    "title": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM",
-    "score": 28,
-    "by": "sbking",
-    "url": "https://forkscript.com/",
-    "comments": 7
+    "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+    "score": 660,
+    "by": "yearoftherabbit",
+    "url": "https://twitter.com/littmath/status/2135122318204526837",
+    "comments": 131
   }
 ]
