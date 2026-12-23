@@ -1,100 +1,93 @@
 [
   {
-    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-    "score": 1248,
-    "by": "hoodied",
-    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-    "comments": 358
-  },
-  {
-    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-    "score": 857,
-    "by": "pif",
+    "title": "Tell HN: Claude Is Stopping My Everything",
+    "score": 1026,
+    "by": "cik",
     "url": "",
-    "comments": 369
+    "comments": 394
   },
   {
-    "title": "Ask HN: Where did you move to from Claude Code",
-    "score": 778,
-    "by": "fnoef",
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "score": 131,
+    "by": "cromka",
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "comments": 42
+  },
+  {
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "score": 314,
+    "by": "fouc",
     "url": "",
-    "comments": 345
+    "comments": 220
   },
   {
-    "title": "Opus 5.6 and Sonnet 5.6",
-    "score": 1249,
-    "by": "_hmj",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "comments": 1334
+    "title": "What Claude 3D Builds produces",
+    "score": 15,
+    "by": "nallana",
+    "url": "https://compilecad.com/claude-3d-builds",
+    "comments": 8
   },
   {
-    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "score": 619,
-    "by": "acossta",
-    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-    "comments": 96
-  },
-  {
-    "title": "Astra Refuses to Write Code",
-    "score": 195,
-    "by": "8lamaster8",
+    "title": "Digikey Dynamic Pricing",
+    "score": 19,
+    "by": "JohnDissappoint",
     "url": "",
-    "comments": 79
+    "comments": 4
   },
   {
-    "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-    "score": 275,
-    "by": "janmo",
-    "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-    "comments": 45
+    "title": "Show HN: Cubicles",
+    "score": 32,
+    "by": "karimmaassen",
+    "url": "https://karimmaassen.com/cubicles/",
+    "comments": 16
   },
   {
-    "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
-    "score": 8,
-    "by": "prototo3",
-    "url": "https://apollo.rokas.dev/",
-    "comments": 6
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "score": 692,
+    "by": "brushfoot",
+    "url": "",
+    "comments": 78
   },
   {
-    "title": "26,435 numbers: how small a neural TTS can get",
-    "score": 17,
-    "by": "theanonymousone",
-    "url": "https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/",
+    "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth",
+    "score": 65,
+    "by": "kirchhoff",
+    "url": "https://random.earth/",
+    "comments": 15
+  },
+  {
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "score": 1538,
+    "by": "notfried",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "comments": 314
+  },
+  {
+    "title": "Show HN: A benchmark for Libc string/memory functions",
+    "score": 39,
+    "by": "zX41ZdbW",
+    "url": "https://github.com/ClickHouse/libcBench",
     "comments": 2
   },
   {
-    "title": "Please Stop Talking to Me with AI",
-    "score": 19,
-    "by": "ndr",
-    "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+    "score": 4,
+    "by": "robotswantdata",
+    "url": "https://yle.fi/a/74-20263893",
+    "comments": 2
+  },
+  {
+    "title": "Show HN: Recovering your data from an undocumented file format using only vizbin",
+    "score": 23,
+    "by": "ycombiredd",
+    "url": "https://github.com/scottvr/vizbin",
     "comments": 3
   },
   {
-    "title": "Apple Container (2025)",
-    "score": 249,
-    "by": "based2",
-    "url": "https://github.com/apple/container",
-    "comments": 58
-  },
-  {
-    "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-    "score": 118,
-    "by": "kristopolous",
-    "url": "https://github.com/day50-dev/unrefuse",
-    "comments": 20
-  },
-  {
-    "title": "Vending-Bench 3",
-    "score": 165,
-    "by": "lukaspetersson",
-    "url": "https://andonlabs.com/evals/vending-bench-3",
-    "comments": 46
-  },
-  {
-    "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-    "score": 660,
-    "by": "yearoftherabbit",
-    "url": "https://twitter.com/littmath/status/2135122318204526837",
-    "comments": 131
+    "title": "Show HN: Jade – A local-first Markdown workspace for humans and AI agents",
+    "score": 10,
+    "by": "anchit555",
+    "url": "https://github.com/ianchitdas/Jade",
+    "comments": 0
   }
 ]
