@@ -1,93 +1,51 @@
 [
   {
-    "title": "Tell HN: Claude Is Stopping My Everything",
-    "score": 1026,
-    "by": "cik",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "score": 492,
+    "by": "theanonymousone",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "comments": 306
+  },
+  {
+    "title": "OpenAI has banned composing music in Codex",
+    "score": 146,
+    "by": "calebj0seph",
+    "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+    "comments": 66
+  },
+  {
+    "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+    "score": 109,
+    "by": "ColinWright",
+    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "comments": 74
+  },
+  {
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "score": 468,
+    "by": "hubraumhugo",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "comments": 218
+  },
+  {
+    "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+    "score": 208,
+    "by": "nojs",
     "url": "",
-    "comments": 394
+    "comments": 118
   },
   {
-    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-    "score": 131,
-    "by": "cromka",
-    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-    "comments": 42
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "score": 197,
+    "by": "rtam07",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "comments": 93
   },
   {
-    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-    "score": 314,
-    "by": "fouc",
-    "url": "",
-    "comments": 220
-  },
-  {
-    "title": "What Claude 3D Builds produces",
-    "score": 15,
-    "by": "nallana",
-    "url": "https://compilecad.com/claude-3d-builds",
-    "comments": 8
-  },
-  {
-    "title": "Digikey Dynamic Pricing",
-    "score": 19,
-    "by": "JohnDissappoint",
-    "url": "",
-    "comments": 4
-  },
-  {
-    "title": "Show HN: Cubicles",
-    "score": 32,
-    "by": "karimmaassen",
-    "url": "https://karimmaassen.com/cubicles/",
-    "comments": 16
-  },
-  {
-    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-    "score": 692,
-    "by": "brushfoot",
-    "url": "",
-    "comments": 78
-  },
-  {
-    "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth",
-    "score": 65,
-    "by": "kirchhoff",
-    "url": "https://random.earth/",
-    "comments": 15
-  },
-  {
-    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-    "score": 1538,
-    "by": "notfried",
-    "url": "https://mistral.ai/news/mistral-discovery/",
-    "comments": 314
-  },
-  {
-    "title": "Show HN: A benchmark for Libc string/memory functions",
-    "score": 39,
-    "by": "zX41ZdbW",
-    "url": "https://github.com/ClickHouse/libcBench",
-    "comments": 2
-  },
-  {
-    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-    "score": 4,
-    "by": "robotswantdata",
-    "url": "https://yle.fi/a/74-20263893",
-    "comments": 2
-  },
-  {
-    "title": "Show HN: Recovering your data from an undocumented file format using only vizbin",
-    "score": 23,
-    "by": "ycombiredd",
-    "url": "https://github.com/scottvr/vizbin",
-    "comments": 3
-  },
-  {
-    "title": "Show HN: Jade – A local-first Markdown workspace for humans and AI agents",
-    "score": 10,
-    "by": "anchit555",
-    "url": "https://github.com/ianchitdas/Jade",
-    "comments": 0
+    "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+    "score": 6,
+    "by": "Brajeshwar",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "comments": 1
   }
 ]
