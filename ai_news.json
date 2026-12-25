@@ -1,51 +1,79 @@
 [
   {
+    "title": "The Grug Brained Developer",
+    "score": 217,
+    "by": "tosh",
+    "url": "https://grugbrain.dev/",
+    "comments": 61
+  },
+  {
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "score": 1783,
+    "by": "jorispeeters",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "comments": 628
+  },
+  {
+    "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+    "score": 34,
+    "by": "YeGoblynQueenne",
+    "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+    "comments": 5
+  },
+  {
+    "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+    "score": 15,
+    "by": "cl3m",
+    "url": "https://github.com/cl3m/swift-native",
+    "comments": 5
+  },
+  {
+    "title": "A full 0-click AirDrop chain from a TLS bug",
+    "score": 389,
+    "by": "tech234a",
+    "url": "https://calif.io/research/airdrop",
+    "comments": 112
+  },
+  {
+    "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+    "score": 22,
+    "by": "wg0",
+    "url": "",
+    "comments": 4
+  },
+  {
+    "title": "Ask HN: What's up with all the AI hate?",
+    "score": 9,
+    "by": "stagas",
+    "url": "",
+    "comments": 11
+  },
+  {
+    "title": "Show HN: Open-source Pixel Art games harness",
+    "score": 57,
+    "by": "legocoder",
+    "url": "https://pixelart.studio/",
+    "comments": 40
+  },
+  {
+    "title": "The IBM mainframe: How it runs and why it survives (2023)",
+    "score": 214,
+    "by": "abixb",
+    "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+    "comments": 100
+  },
+  {
     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "score": 492,
+    "score": 1244,
     "by": "theanonymousone",
     "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-    "comments": 306
+    "comments": 742
   },
   {
-    "title": "OpenAI has banned composing music in Codex",
-    "score": 146,
-    "by": "calebj0seph",
-    "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-    "comments": 66
-  },
-  {
-    "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-    "score": 109,
-    "by": "ColinWright",
-    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-    "comments": 74
-  },
-  {
-    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-    "score": 468,
-    "by": "hubraumhugo",
-    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-    "comments": 218
-  },
-  {
-    "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-    "score": 208,
-    "by": "nojs",
-    "url": "",
-    "comments": 118
-  },
-  {
-    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-    "score": 197,
-    "by": "rtam07",
-    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-    "comments": 93
-  },
-  {
-    "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
-    "score": 6,
-    "by": "Brajeshwar",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-    "comments": 1
+    "title": "Nature.com Is Unavailable",
+    "score": 7,
+    "by": "cvanelteren",
+    "url": "https://www.nature.com/",
+    "comments": 2
   }
 ]
