@@ -1,79 +1,93 @@
 [
   {
-    "title": "The Grug Brained Developer",
-    "score": 217,
+    "title": "Lost our home in Georgia to eminent domain for a data center",
+    "score": 84,
+    "by": "paulnpace",
+    "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+    "comments": 33
+  },
+  {
+    "title": "Ask HN: Why are phone networks not compromised yet?",
+    "score": 16,
+    "by": "ilumanty",
+    "url": "",
+    "comments": 12
+  },
+  {
+    "title": "German voice actors who fear being dubbed out of existence by AI",
+    "score": 19,
+    "by": "Brotikset",
+    "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+    "comments": 17
+  },
+  {
+    "title": "The Grug Brained Developer (2022)",
+    "score": 703,
     "by": "tosh",
     "url": "https://grugbrain.dev/",
-    "comments": 61
+    "comments": 215
+  },
+  {
+    "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+    "score": 195,
+    "by": "tosh",
+    "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+    "comments": 31
+  },
+  {
+    "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+    "score": 29,
+    "by": "a_tsyganok",
+    "url": "",
+    "comments": 47
   },
   {
     "title": "Open-source AI backers are organizing for a Washington fight",
-    "score": 1783,
+    "score": 1978,
     "by": "jorispeeters",
     "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-    "comments": 628
+    "comments": 707
   },
   {
-    "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-    "score": 34,
-    "by": "YeGoblynQueenne",
-    "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-    "comments": 5
-  },
-  {
-    "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-    "score": 15,
-    "by": "cl3m",
-    "url": "https://github.com/cl3m/swift-native",
-    "comments": 5
-  },
-  {
-    "title": "A full 0-click AirDrop chain from a TLS bug",
-    "score": 389,
-    "by": "tech234a",
-    "url": "https://calif.io/research/airdrop",
-    "comments": 112
-  },
-  {
-    "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
-    "score": 22,
-    "by": "wg0",
+    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "score": 334,
+    "by": "dmitriisn",
     "url": "",
-    "comments": 4
+    "comments": 226
   },
   {
-    "title": "Ask HN: What's up with all the AI hate?",
-    "score": 9,
-    "by": "stagas",
-    "url": "",
-    "comments": 11
+    "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+    "score": 206,
+    "by": "aiNohY6g",
+    "url": "https://github.com/daedlock/hyperbox",
+    "comments": 131
   },
   {
-    "title": "Show HN: Open-source Pixel Art games harness",
-    "score": 57,
-    "by": "legocoder",
-    "url": "https://pixelart.studio/",
-    "comments": 40
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "score": 422,
+    "by": "enraged_camel",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "comments": 269
   },
   {
-    "title": "The IBM mainframe: How it runs and why it survives (2023)",
-    "score": 214,
-    "by": "abixb",
-    "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-    "comments": 100
+    "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+    "score": 76,
+    "by": "saikatsg",
+    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+    "comments": 8
   },
   {
-    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "score": 1244,
-    "by": "theanonymousone",
-    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-    "comments": 742
+    "title": "OpenPOL: An open project to build an AI that belongs to everyone",
+    "score": 11,
+    "by": "lume-opeonpol",
+    "url": "https://github.com/openpol-world/openpol",
+    "comments": 1
   },
   {
-    "title": "Nature.com Is Unavailable",
-    "score": 7,
-    "by": "cvanelteren",
-    "url": "https://www.nature.com/",
-    "comments": 2
+    "title": "Hardening Neural Networks for Space",
+    "score": 38,
+    "by": "gmays",
+    "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+    "comments": 8
   }
 ]
